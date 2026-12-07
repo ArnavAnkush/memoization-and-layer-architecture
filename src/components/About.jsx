@@ -1,6 +1,6 @@
 import React from "react";
 
-const About = () => {
+const About = ({ users }) => {
   console.log("About rendering");
   return (
     <div>
@@ -9,4 +9,6 @@ const About = () => {
   );
 };
 
-export default React.memo(About);
+export default React.memo(About, (prevProps, nextProps) => {
+  return prevProps.users.name === nextProps.users.name;
+});
