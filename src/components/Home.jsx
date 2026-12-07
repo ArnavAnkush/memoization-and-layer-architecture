@@ -9,4 +9,6 @@ const Home = React.memo(() => {
   );
 });
 
-export default Home;
+export default React.memo(Home, (prevProps, nextProps) => {
+  return prevProps.users.id === nextProps.users.id;
+});
