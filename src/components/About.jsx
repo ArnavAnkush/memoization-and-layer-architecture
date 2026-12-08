@@ -1,7 +1,8 @@
 import React from "react";
 
-const About = ({ users }) => {
+const About = ({ users, greet }) => {
   console.log("About rendering");
+  greet();
   return (
     <div>
       <h1>About this side</h1>
